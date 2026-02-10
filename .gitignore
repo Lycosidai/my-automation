@@ -1,0 +1,7 @@
+*.xlsx
+*.log
+*.png
+*.json
+venv/
+__pycache__/
+nohup.out
